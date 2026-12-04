@@ -1,0 +1,48 @@
+AARAV SHARMA
+Bengaluru, India | aarav.sharma@example.com | +91 98765 43210
+github.com/aaravsharma | linkedin.com/in/aaravsharma
+
+SUMMARY
+Final-year Computer Science student and backend developer. Comfortable with Python, FastAPI and PostgreSQL. Built a few ML projects. Looking for a software engineering role.
+
+SKILLS
+Languages: Python, Java, JavaScript, SQL
+Frameworks: FastAPI, Flask, React, Node.js
+Tools: Git, Docker, PostgreSQL, Redis, Linux
+Libraries: pandas, NumPy, scikit-learn, PyTorch
+
+EXPERIENCE
+Backend Developer Intern — Zynetic Labs, Bengaluru (May 2025 – Aug 2025)
+- Worked on the payments service using FastAPI and PostgreSQL.
+- Wrote APIs for refunds and reconciliation.
+- Helped reduce response time by improving queries.
+- Attended daily standups and wrote documentation.
+
+Software Engineering Intern — Wipro (Jun 2024 – Jul 2024)
+- Responsible for writing test cases in Java.
+- Worked with the QA team on regression testing.
+- Used Jira for tracking bugs.
+
+PROJECTS
+Crime Rate Prediction (2025)
+- Built a machine learning model to predict crime rates using scikit-learn.
+- Used a dataset of 50,000 records from Kaggle.
+- Achieved an R2 score of 0.87.
+- Made a Flask API to serve predictions.
+
+Resume Parser (2024)
+- Created a Python tool that extracts text from PDF resumes using PyMuPDF.
+- Used regex to find emails and phone numbers.
+- Added a simple Streamlit demo.
+
+EDUCATION
+B.Tech in Computer Science, Vellore Institute of Technology, 2021 – 2025
+CGPA: 8.6/10
+Relevant coursework: DBMS, Operating Systems, Machine Learning
+
+CERTIFICATIONS
+- AWS Cloud Practitioner (2024)
+- DeepLearning.AI Machine Learning Specialization (2023)
+
+AWARDS
+- Winner, Smart India Hackathon internal round (2024)

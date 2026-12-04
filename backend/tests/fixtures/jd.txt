@@ -1,0 +1,29 @@
+Job Title: Backend Software Engineer (Python) — Nexus Payments, Bengaluru (Hybrid)
+
+About the role
+Nexus Payments builds payment infrastructure for Indian fintechs. You will own backend services that move money, design APIs used by 40+ partners, and work closely with product and compliance.
+
+Responsibilities
+- Design, build and operate Python microservices handling high-volume payment flows.
+- Own service reliability: SLOs, on-call, incident response, and postmortems.
+- Model data in PostgreSQL and optimise slow queries.
+- Build event-driven workflows using Kafka and Redis.
+- Write and review design docs, tests and CI/CD pipelines.
+- Collaborate with compliance on audit logging and PCI-DSS requirements.
+
+Required
+- 1+ years professional backend development in Python (FastAPI or Django).
+- Strong SQL and relational data modelling; query optimisation experience.
+- Experience with Docker and CI/CD in production.
+- Solid understanding of REST API design and authentication (OAuth2, JWT).
+- Bachelor's degree in Computer Science or equivalent.
+- Strong written communication.
+
+Nice to have
+- Kafka or other streaming platforms.
+- Payments, fintech or regulated-industry experience.
+- Observability tooling (Prometheus, Grafana, OpenTelemetry).
+- Kubernetes.
+- Experience with AWS (ECS, RDS, Lambda).
+
+We look for engineers who take ownership, reason about failure modes, and can explain trade-offs clearly.
